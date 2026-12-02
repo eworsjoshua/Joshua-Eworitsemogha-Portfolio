@@ -1,0 +1,2059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joshua Eworitsemogha — Product Manager &amp; Full-Stack Engineer</title>
+  <meta name="description" content="Product Manager and Full-Stack Software Engineer (Python, Django, React). Co-founder &amp; Head of Product at Verifakt, backed by 8+ years of commercial &amp; marketing strategy in Lagos.">
+  <meta property="og:title" content="Joshua Eworitsemogha — Product Manager &amp; Full-Stack Engineer">
+  <meta property="og:description" content="I take products from PRD to production. Product Management, Full-Stack Engineering (Python/Django/React), and 8+ years of commercial GTM experience.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0d10'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' fill='%23c6f24e'%3EJE.%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --bg-soft: #101419;
+      --card: #13171c;
+      --card-hi: #181d24;
+      --line: #232a33;
+      --line-hi: #34404d;
+      --tx: #eef1f4;
+      --mu: #9aa5b4;
+      --ac: #c6f24e;
+      --ac-dim: rgba(198, 242, 78, 0.1);
+      --ac2: #ff6b3d;
+      --r: 20px;
+      --sans: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+      --serif: 'Instrument Serif', Georgia, serif;
+      --mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--tx);
+      font: 400 16px/1.65 var(--sans);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--ac);
+      outline-offset: 3px;
+    }
+
+    .wrap {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section {
+      padding: 100px 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      font: 500 12px var(--mono);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ac);
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      font: 400 clamp(34px, 5vw, 58px)/1.05 var(--serif);
+      margin-bottom: 16px;
+    }
+
+    h2 em, h1 em {
+      color: var(--ac);
+      font-style: italic;
+    }
+
+    .lead {
+      color: var(--mu);
+      max-width: 670px;
+      font-size: 18px;
+    }
+
+    #glow {
+      position: fixed;
+      width: 440px;
+      height: 440px;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+      background: radial-gradient(circle, rgba(198, 242, 78, 0.09), transparent 65%);
+      transform: translate(-50%, -50%);
+      left: 50%;
+      top: 30%;
+    }
+
+    /* Navigation */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 60;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(11, 13, 16, 0.82);
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav .wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 68px;
+      gap: 16px;
+    }
+
+    .logo {
+      font: 700 18px var(--sans);
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .logo span {
+      color: var(--ac);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      font-size: 14px;
+      color: var(--mu);
+      padding: 0;
+    }
+
+    .nav-links a {
+      padding: 6px 2px;
+      position: relative;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--tx);
+    }
+
+    .nav-links a.active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      background: var(--ac);
+      border-radius: 2px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .menu-btn {
+      display: none;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      width: 42px;
+      height: 42px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .menu-btn svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      top: 68px;
+      left: 0;
+      right: 0;
+      background: rgba(11, 13, 16, 0.97);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+      padding: 20px 24px 28px;
+      z-index: 59;
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-drawer a {
+      display: block;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 16px;
+      color: var(--tx);
+    }
+
+    .mobile-drawer .drawer-cta {
+      display: flex;
+      gap: 10px;
+      margin-top: 18px;
+      flex-wrap: wrap;
+    }
+
+    #bar {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      height: 2px;
+      background: var(--ac);
+      width: 0;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 99px;
+      font-weight: 500;
+      font-size: 14px;
+      border: 1px solid var(--line);
+      background: rgba(19, 23, 28, 0.65);
+      cursor: pointer;
+      transition: border-color 0.25s, background 0.25s, transform 0.2s;
+      will-change: transform;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      border-color: var(--ac);
+    }
+
+    .btn.p {
+      background: var(--ac);
+      color: #0b0d10;
+      border-color: var(--ac);
+      font-weight: 600;
+    }
+
+    .btn.p:hover {
+      background: #d3f76c;
+    }
+
+    .btn.sm {
+      padding: 9px 16px;
+      font-size: 13px;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: calc(100vh - 40px);
+      display: flex;
+      align-items: center;
+      padding: 112px 0 40px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero .wrap {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .tag {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      font: 500 12px var(--mono);
+      color: var(--tx);
+      background: rgba(198, 242, 78, 0.06);
+      border: 1px solid rgba(198, 242, 78, 0.25);
+      padding: 7px 14px;
+      border-radius: 99px;
+      margin-bottom: 22px;
+    }
+
+    .tag i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--ac);
+      box-shadow: 0 0 0 0 var(--ac);
+      animation: pl 2s infinite;
+      flex-shrink: 0;
+    }
+
+    @keyframes pl {
+      70% { box-shadow: 0 0 0 10px transparent; }
+    }
+
+    h1 {
+      font: 400 clamp(44px, 6.2vw, 84px)/0.98 var(--serif);
+      letter-spacing: -0.02em;
+    }
+
+    .hero .lead {
+      margin: 22px 0 24px;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .hero .lead strong {
+      color: var(--tx);
+      font-weight: 600;
+    }
+
+    .role-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    .role-pill {
+      font: 500 12px var(--mono);
+      padding: 6px 12px;
+      border-radius: 99px;
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--tx);
+    }
+
+    .role-pill.primary {
+      border-color: rgba(198, 242, 78, 0.4);
+      color: var(--ac);
+    }
+
+    .cta {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Portrait frame */
+    .photo-wrap {
+      position: relative;
+      max-width: 390px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .photo {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      border-radius: 28px;
+      overflow: hidden;
+      border: 1px solid var(--line-hi);
+      background: linear-gradient(160deg, #1b212a, #10141a);
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+    }
+
+    .photo::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(11, 13, 16, 0.55) 0%, transparent 32%);
+      pointer-events: none;
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 12%;
+      display: block;
+    }
+
+    .badge {
+      position: absolute;
+      z-index: 3;
+      background: rgba(19, 23, 28, 0.92);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--line-hi);
+      border-radius: 14px;
+      padding: 10px 14px;
+      font: 500 11px var(--mono);
+      color: var(--mu);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      animation: fl 5s ease-in-out infinite;
+    }
+
+    .badge b {
+      display: block;
+      font: 600 16px var(--sans);
+      color: var(--ac);
+      margin-top: 2px;
+    }
+
+    @keyframes fl {
+      50% { transform: translateY(-8px); }
+    }
+
+    /* Stats */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      overflow: hidden;
+      margin-top: 32px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .stats div {
+      background: var(--card);
+      padding: 24px;
+    }
+
+    .stats b {
+      font: 400 44px var(--serif);
+      color: var(--ac);
+      line-height: 1;
+    }
+
+    .stats span {
+      display: block;
+      color: var(--mu);
+      font-size: 13px;
+      margin-top: 8px;
+    }
+
+    .rv {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+
+    .rv.on {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* Focus / What I Do Pillars */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 40px;
+    }
+
+    .pillar {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.25s, transform 0.25s;
+    }
+
+    .pillar.primary {
+      border-color: rgba(198, 242, 78, 0.35);
+      background: linear-gradient(180deg, rgba(198, 242, 78, 0.04), var(--card));
+    }
+
+    .pillar:hover {
+      border-color: var(--ac);
+      transform: translateY(-3px);
+    }
+
+    .pillar .kicker {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font: 500 11px var(--mono);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ac);
+      margin-bottom: 14px;
+    }
+
+    .pillar .kicker .badge-soft {
+      font-size: 10px;
+      padding: 3px 9px;
+      border-radius: 99px;
+      border: 1px solid var(--line-hi);
+      color: var(--mu);
+    }
+
+    .pillar.primary .kicker .badge-soft {
+      border-color: rgba(198, 242, 78, 0.35);
+      color: var(--ac);
+    }
+
+    .pillar h3 {
+      font: 600 22px/1.25 var(--sans);
+      margin-bottom: 10px;
+    }
+
+    .pillar p {
+      color: var(--mu);
+      font-size: 15px;
+      margin-bottom: 18px;
+    }
+
+    .pillar .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .pillar .tags span {
+      font: 11px var(--mono);
+      color: var(--tx);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 4px 9px;
+    }
+
+    /* Flagship Verifakt */
+    .flag {
+      background: linear-gradient(180deg, #131a14, var(--card));
+      border: 1px solid #2b3b23;
+      border-radius: 28px;
+      padding: clamp(24px, 4vw, 48px);
+    }
+
+    .flag-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .flag .top {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .pill {
+      font: 500 12px var(--mono);
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      padding: 5px 12px;
+      color: var(--mu);
+    }
+
+    .pill.g {
+      color: var(--ac);
+      border-color: #3f5724;
+      background: rgba(198, 242, 78, 0.06);
+    }
+
+    .brand-plate {
+      background: #f6f8f5;
+      border-radius: 16px;
+      padding: 14px 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+    }
+
+    .brand-plate img {
+      display: block;
+      max-height: 44px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      margin-top: 28px;
+    }
+
+    .steps {
+      display: grid;
+      gap: 10px;
+    }
+
+    .st {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 15px 18px;
+      cursor: pointer;
+      transition: 0.3s;
+      background: rgba(0, 0, 0, 0.25);
+      text-align: left;
+      width: 100%;
+    }
+
+    .st i {
+      font: 500 13px var(--mono);
+      font-style: normal;
+      color: var(--mu);
+    }
+
+    .st.on {
+      border-color: var(--ac);
+      background: rgba(198, 242, 78, 0.08);
+      transform: translateX(6px);
+    }
+
+    .st.on i {
+      color: var(--ac);
+    }
+
+    .st b {
+      font-weight: 500;
+      display: block;
+    }
+
+    .st span {
+      display: block;
+      font-size: 13px;
+      color: var(--mu);
+    }
+
+    .dash {
+      background: #0c0f13;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .dash .h {
+      display: flex;
+      justify-content: space-between;
+      font: 12px var(--mono);
+      color: var(--mu);
+      margin-bottom: 18px;
+    }
+
+    .bars {
+      display: flex;
+      gap: 9px;
+      align-items: flex-end;
+      height: 120px;
+    }
+
+    .bars i {
+      flex: 1;
+      background: linear-gradient(var(--ac), #6c8a22);
+      border-radius: 6px 6px 0 0;
+      height: 12%;
+      transition: height 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    .feed {
+      margin-top: 16px;
+      display: grid;
+      gap: 8px;
+      font: 12px var(--mono);
+    }
+
+    .feed div {
+      display: flex;
+      justify-content: space-between;
+      padding: 9px 12px;
+      background: var(--card);
+      border-radius: 10px;
+      animation: in 0.5s;
+    }
+
+    @keyframes in {
+      from { opacity: 0; transform: translateY(-6px); }
+    }
+
+    .ok { color: var(--ac); }
+    .bad { color: var(--ac2); }
+
+    .note {
+      font: 11px var(--mono);
+      color: var(--mu);
+      margin-top: 10px;
+    }
+
+    .out {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 30px;
+    }
+
+    .out div {
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+      color: var(--mu);
+      font-size: 15px;
+    }
+
+    .out b {
+      display: block;
+      color: var(--tx);
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .ownership-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .own-card {
+      background: rgba(11, 13, 16, 0.55);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .own-card small {
+      font: 11px var(--mono);
+      color: var(--ac);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .own-card h4 {
+      font: 600 18px/1.3 var(--sans);
+      margin: 8px 0;
+    }
+
+    .own-card p {
+      color: var(--mu);
+      font-size: 14px;
+    }
+
+    /* Filterable Selected Work */
+    .work-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .filters {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .filters button {
+      background: none;
+      border: 0;
+      color: var(--mu);
+      font: 500 13px var(--sans);
+      padding: 8px 16px;
+      border-radius: 99px;
+      cursor: pointer;
+      transition: 0.25s;
+    }
+
+    .filters button.on {
+      background: var(--ac);
+      color: #0b0d10;
+      font-weight: 600;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 34px;
+    }
+
+    .grid.three {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      overflow: hidden;
+      transition: transform 0.25s, border-color 0.25s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      border-color: var(--ac);
+      transform: translateY(-3px);
+    }
+
+    .card.hidden {
+      display: none;
+    }
+
+    .card .stage {
+      background: #f5f7f4;
+      min-height: 170px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+      border-bottom: 1px solid var(--line);
+      position: relative;
+    }
+
+    .card .stage img {
+      max-height: 92px;
+      max-width: 82%;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .card .stage.dark-stage {
+      background: linear-gradient(145deg, #0e1318, #141a21);
+      color: var(--tx);
+      padding: 22px;
+      align-items: stretch;
+      justify-content: space-between;
+      flex-direction: column;
+    }
+
+    .spec-preview {
+      display: grid;
+      gap: 8px;
+      font: 12px var(--mono);
+    }
+
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 9px 12px;
+    }
+
+    .spec-row .status {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      background: rgba(198, 242, 78, 0.12);
+      color: var(--ac);
+    }
+
+    .card .bd {
+      padding: 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card small {
+      font: 500 11px var(--mono);
+      color: var(--ac);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .card h3 {
+      font: 600 21px/1.25 var(--sans);
+      margin: 8px 0 10px;
+    }
+
+    .card p {
+      color: var(--mu);
+      font-size: 15px;
+    }
+
+    .card ul {
+      margin: 12px 0 0 18px;
+      color: var(--mu);
+      font-size: 14px;
+      display: grid;
+      gap: 4px;
+    }
+
+    .card .card-foot {
+      margin-top: auto;
+      padding-top: 18px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .card.wide {
+      grid-column: span 2;
+    }
+
+    /* Engineering section */
+    .build {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      margin-top: 38px;
+    }
+
+    .term {
+      background: #07090b;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      font: 13px/1.8 var(--mono);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .term .tb {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--line);
+      background: #0c0f14;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .term .dots {
+      display: flex;
+      gap: 7px;
+    }
+
+    .term .dots i {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #2a313a;
+    }
+
+    .term-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .term-tabs button {
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--mu);
+      font: 500 11px var(--mono);
+      padding: 4px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .term-tabs button.on {
+      border-color: var(--ac);
+      color: var(--ac);
+      background: rgba(198, 242, 78, 0.08);
+    }
+
+    .term pre {
+      padding: 22px;
+      white-space: pre-wrap;
+      min-height: 290px;
+      color: #c5d0dc;
+      margin: 0;
+    }
+
+    .term .c {
+      color: var(--ac);
+    }
+
+    .term .m {
+      color: var(--mu);
+    }
+
+    .stack {
+      display: grid;
+      gap: 14px;
+    }
+
+    .stack > div {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px 20px;
+    }
+
+    .stack small {
+      font: 500 11px var(--mono);
+      color: var(--ac);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .stack p {
+      margin-top: 6px;
+      font-size: 15px;
+      color: var(--mu);
+    }
+
+    .stack p b {
+      color: var(--tx);
+    }
+
+    /* Transferable Lens & Timeline */
+    .lens {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      padding: 5px;
+      margin: 28px 0 24px;
+    }
+
+    .lens button {
+      background: none;
+      border: 0;
+      color: var(--mu);
+      font: 500 14px var(--sans);
+      padding: 10px 20px;
+      border-radius: 99px;
+      cursor: pointer;
+      transition: 0.25s;
+    }
+
+    .lens button.on {
+      background: var(--ac);
+      color: #0b0d10;
+      font-weight: 600;
+    }
+
+    .map {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .map div {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      padding: 22px;
+      min-height: 155px;
+      transition: 0.3s;
+    }
+
+    .map div:hover {
+      border-color: var(--ac);
+    }
+
+    .map small {
+      font: 500 11px var(--mono);
+      color: var(--ac);
+      letter-spacing: 0.12em;
+    }
+
+    .map b {
+      display: block;
+      margin-top: 10px;
+      font-size: 17px;
+      line-height: 1.35;
+      font-weight: 500;
+    }
+
+    .map span {
+      display: block;
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--mu);
+    }
+
+    .tl {
+      margin-top: 48px;
+      border-left: 1px solid var(--line);
+      padding-left: 30px;
+      display: grid;
+      gap: 24px;
+    }
+
+    .tl div {
+      position: relative;
+    }
+
+    .tl div::before {
+      content: '';
+      position: absolute;
+      left: -36px;
+      top: 8px;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 2px solid var(--mu);
+    }
+
+    .tl .now::before {
+      background: var(--ac);
+      border-color: var(--ac);
+      box-shadow: 0 0 0 4px rgba(198, 242, 78, 0.15);
+    }
+
+    .tl small {
+      font: 12px var(--mono);
+      color: var(--mu);
+    }
+
+    .tl b {
+      display: block;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .tl span {
+      color: var(--mu);
+      font-size: 15px;
+    }
+
+    .subhead {
+      font: 400 28px/1.2 var(--serif);
+      margin: 54px 0 8px;
+    }
+
+    .sublead {
+      color: var(--mu);
+      font-size: 15px;
+      margin-bottom: 22px;
+    }
+
+    /* Toolkit & Testimonials */
+    .mq {
+      overflow: hidden;
+      border-block: 1px solid var(--line);
+      padding: 20px 0;
+      margin-top: 36px;
+      mask: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+      -webkit-mask: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+    }
+
+    .mq div {
+      display: flex;
+      gap: 44px;
+      width: max-content;
+      animation: mq 34s linear infinite;
+      font: 400 26px var(--serif);
+      color: var(--mu);
+    }
+
+    .mq span:nth-child(3n) {
+      color: var(--ac);
+    }
+
+    @keyframes mq {
+      to { transform: translateX(-50%); }
+    }
+
+    .tg {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 36px;
+    }
+
+    .tg div {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      padding: 22px;
+    }
+
+    .tg b {
+      display: block;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .tg span {
+      display: inline-block;
+      font: 12px var(--mono);
+      color: var(--mu);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 4px 9px;
+      margin: 0 5px 6px 0;
+    }
+
+    .q {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 36px;
+    }
+
+    .q blockquote {
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      padding: 26px;
+      background: var(--card);
+      color: var(--mu);
+      font-size: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .q cite {
+      display: block;
+      margin-top: 16px;
+      font-style: normal;
+      color: var(--tx);
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    /* Contact */
+    .contact {
+      text-align: center;
+      border: 1px solid var(--line);
+      border-radius: 32px;
+      padding: clamp(40px, 7vw, 84px) 24px;
+      background: radial-gradient(circle at 50% 0, rgba(198, 242, 78, 0.12), transparent 60%), var(--card);
+    }
+
+    .contact h2 {
+      font-size: clamp(38px, 6.5vw, 76px);
+    }
+
+    .contact p {
+      color: var(--mu);
+      max-width: 560px;
+      margin: 12px auto 0;
+      font-size: 16px;
+    }
+
+    .links {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    footer {
+      padding: 36px 0 48px;
+      color: var(--mu);
+      font: 12px var(--mono);
+      text-align: center;
+      border-top: 1px solid var(--line);
+    }
+
+    @media (max-width: 960px) {
+      .hero .wrap,
+      .cols,
+      .build {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 96px;
+      }
+
+      .photo-wrap {
+        max-width: 330px;
+      }
+
+      .pillars,
+      .ownership-grid,
+      .grid.three,
+      .map,
+      .stats,
+      .tg {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .grid,
+      .q,
+      .out {
+        grid-template-columns: 1fr;
+      }
+
+      .card.wide {
+        grid-column: auto;
+      }
+
+      .nav-links,
+      .nav-actions .hide-sm {
+        display: none;
+      }
+
+      .menu-btn {
+        display: inline-flex;
+      }
+
+      section {
+        padding: 74px 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .pillars,
+      .ownership-grid,
+      .grid.three,
+      .map,
+      .stats,
+      .tg {
+        grid-template-columns: 1fr;
+      }
+
+      .badge {
+        display: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+      .rv {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="glow" aria-hidden="true"></div>
+
+  <nav aria-label="Primary navigation">
+    <div class="wrap">
+      <a class="logo" href="#top">Joshua E<span>.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#focus">What I Do</a></li>
+        <li><a href="#verifakt">Verifakt</a></li>
+        <li><a href="#product">Product Work</a></li>
+        <li><a href="#engineering">Engineering</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a href="#toolkit">Toolkit</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn sm hide-sm" href="https://docs.google.com/document/d/1PTm2-WDxG5BG47kMFw1wnhEwLemzUwUy66h-MCrvuq8/edit?usp=sharing" target="_blank" rel="noopener">Résumé ↗</a>
+        <a class="btn p sm" href="#contact" data-mag>Let’s talk</a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="bar"></div>
+  </nav>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <a href="#focus">What I Do (PM &amp; Engineering)</a>
+    <a href="#verifakt">Flagship: Verifakt</a>
+    <a href="#product">Product Work</a>
+    <a href="#engineering">Full-Stack Engineering</a>
+    <a href="#background">Transferable Marketing Background</a>
+    <a href="#toolkit">Toolkit &amp; Testimonials</a>
+    <div class="drawer-cta">
+      <a class="btn p sm" href="#contact">Let’s talk</a>
+      <a class="btn sm" href="https://docs.google.com/document/d/1PTm2-WDxG5BG47kMFw1wnhEwLemzUwUy66h-MCrvuq8/edit?usp=sharing" target="_blank" rel="noopener">Résumé ↗</a>
+    </div>
+  </div>
+
+  <main>
+    <header class="hero" id="top">
+      <div class="wrap">
+        <div>
+          <div class="tag"><i></i>Product Manager &amp; Full-Stack Engineer · Co-founder, Verifakt</div>
+          <h1>I take products from <em>PRD to production</em>.</h1>
+          <p class="lead">
+            I’m <strong>Joshua Eworitsemogha</strong> — a Product Manager and Full-Stack Software Engineer building 0→1 products, running agile sprints, and shipping Python/Django &amp; React applications. Backed by 8+ years in commercial and marketing strategy, I build products grounded in real market demand.
+          </p>
+          <div class="role-pills" aria-label="Core disciplines">
+            <span class="role-pill primary">Product Management</span>
+            <span class="role-pill primary">Full-Stack Engineering (Python · Django · React)</span>
+            <span class="role-pill">Commercial &amp; GTM Strategy</span>
+          </div>
+          <div class="cta">
+            <a class="btn p" href="#product" data-mag>Explore Product &amp; Engineering →</a>
+            <a class="btn" href="#verifakt" data-mag>See Verifakt (Flagship)</a>
+            <a class="btn" href="#contact" data-mag>Get in touch</a>
+          </div>
+        </div>
+
+        <div class="photo-wrap">
+          <div class="photo">
+            <img src="images/joshua.jpg" alt="Joshua Eworitsemogha — Product Manager and Full-Stack Engineer">
+          </div>
+          <div class="badge" style="top: 8%; left: -24px;">0 → 1 Product<b>Verifakt, live</b></div>
+          <div class="badge" style="bottom: 8%; right: -16px; animation-delay: -2.2s;">Full-stack<b>Python · Django · React</b></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <div class="stats rv">
+        <div><b data-n="8" data-s="+">0</b><span>years across product, ops &amp; marketing</span></div>
+        <div><b data-n="20" data-s="+">0</b><span>projects &amp; campaigns delivered end to end</span></div>
+        <div><b data-n="4" data-s=" wks">0</b><span>PRD to shipped MVP (The Royals)</span></div>
+        <div><b data-n="25" data-s="%">0</b><span>revenue growth from structured GTM</span></div>
+      </div>
+    </div>
+
+    <section id="focus">
+      <div class="wrap">
+        <div class="eyebrow rv">Role clarity</div>
+        <h2 class="rv">What I do: <em>Product &amp; Engineering</em>, sharpened by market truth.</h2>
+        <p class="lead rv">
+          My primary focus is building software products end to end — owning the product strategy and shipping full-stack code, while bringing commercial rigour from 8+ years in marketing and operations.
+        </p>
+
+        <div class="pillars">
+          <article class="pillar primary rv">
+            <div>
+              <div class="kicker"><span>01 · Product Management</span><span class="badge-soft">Core Focus</span></div>
+              <h3>Discovery, PRDs &amp; Delivery</h3>
+              <p>Turning ambiguous business goals into structured roadmaps, clear Jira acceptance criteria, agile/WAGILE sprints, UAT sign-off, pricing models, and GTM rollouts.</p>
+            </div>
+            <div class="tags">
+              <span>PRDs</span><span>Roadmapping</span><span>Jira / Scrum</span><span>UAT</span><span>Pricing &amp; GTM</span>
+            </div>
+          </article>
+
+          <article class="pillar primary rv">
+            <div>
+              <div class="kicker"><span>02 · Full-Stack Engineering</span><span class="badge-soft">Core Focus</span></div>
+              <h3>APIs, Databases &amp; Web Apps</h3>
+              <p>Building prototypes and production-ready systems myself — designing relational schemas, JWT/RBAC REST APIs in Django, React frontends, and Dockerized deployments.</p>
+            </div>
+            <div class="tags">
+              <span>Python</span><span>Django / DRF</span><span>React</span><span>PostgreSQL</span><span>Docker</span>
+            </div>
+          </article>
+
+          <article class="pillar rv">
+            <div>
+              <div class="kicker"><span>03 · Marketing &amp; Growth</span><span class="badge-soft">Transferable Edge</span></div>
+              <h3>Commercial &amp; User Insight</h3>
+              <p>8+ years leading FMCG activations, enterprise partnerships, and BTL execution — meaning my product specs reflect how real buyers decide, adopt, and renew.</p>
+            </div>
+            <div class="tags">
+              <span>User Insights</span><span>Positioning</span><span>Stakeholders</span><span>ROI &amp; Metrics</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="verifakt">
+      <div class="wrap">
+        <div class="flag rv">
+          <div class="flag-head">
+            <div>
+              <div class="top">
+                <span class="pill g">Flagship · Co-founder &amp; Head of Product</span>
+                <span class="pill">Oct 2025 → Present</span>
+                <span class="pill">Live in market</span>
+                <span class="pill">PM + 0→1 Prototype</span>
+              </div>
+              <h2>Verifakt: proof that a field <em>activation</em> actually happened.</h2>
+            </div>
+            <div class="brand-plate">
+              <img src="images/verifakt-logo.png" alt="Verifakt logo">
+            </div>
+          </div>
+
+          <p class="lead">
+            Brands and agencies pay for field marketing activations they can’t verify: photos get recycled, customer data gets padded, and rewards go missing. Verifakt replaces trust-me spreadsheets with real-time geofenced verification, fraud detection, and an immutable audit trail.
+          </p>
+
+          <div class="cols">
+            <div>
+              <div class="steps" id="steps" role="tablist" aria-label="Verifakt workflow steps">
+                <button class="st on" type="button"><i>01</i><div><b>Promoter is physically on-site</b><span>Geofenced presence verified, not claimed</span></div></button>
+                <button class="st" type="button"><i>02</i><div><b>A real customer is engaged</b><span>Flags fake or duplicate entries in real time</span></div></button>
+                <button class="st" type="button"><i>03</i><div><b>Every reward &amp; stock item tracked</b><span>Issued, redeemed, and reconciled</span></div></button>
+                <button class="st" type="button"><i>04</i><div><b>Audit trail &amp; instant reports</b><span>Clients see verified impact as it happens</span></div></button>
+              </div>
+            </div>
+            <div>
+              <div class="dash">
+                <div class="h"><span>LIVE CAMPAIGN TELEMETRY</span><span class="ok">● verified</span></div>
+                <div class="bars" id="bars"></div>
+                <div class="feed" id="feed"></div>
+                <div class="note">Interactive simulation of the verification feed.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="out">
+            <div><b>Less reconciliation time</b>Field data arrives structured and verified, eliminating manual photo-to-spreadsheet audits.</div>
+            <div><b>Fake data caught early</b>Duplicate or fabricated customer entries are flagged before payouts happen.</div>
+            <div><b>Faster reporting</b>Client reporting shifts from days of chasing agencies to near real-time visibility.</div>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin:42px 0 8px">
+            <h3 style="font:400 28px var(--serif)">What I own at Verifakt</h3>
+            <a class="btn p" href="https://verifakt.com.ng/" target="_blank" rel="noopener" data-mag>Visit verifakt.com.ng ↗</a>
+          </div>
+
+          <div class="ownership-grid">
+            <div class="own-card">
+              <small>Prototype-led discovery</small>
+              <h4>Built v1 myself</h4>
+              <p>Built the first working prototype (July 2026) to validate workflows with real field teams, then handed a proven spec to engineering co-founders for production scaling.</p>
+            </div>
+            <div class="own-card">
+              <small>Roadmap &amp; delivery</small>
+              <h4>Feature log, releases &amp; pilots</h4>
+              <p>Own the prioritised feature log (daily closeout, engagement capture, supervisor photos, AI campaign reports) and versioned releases — pilot deployed Nov 2026 on a major energy-brand activation.</p>
+            </div>
+            <div class="own-card">
+              <small>Commercial &amp; enterprise ops</small>
+              <h4>Pricing, GTM &amp; contracts</h4>
+              <p>Designed per-personnel and per-engagement pricing tiers, GTM plan, funding application, investor deck, promoter training, plus enterprise MSSA, SLA, DPA and SOW contracts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="product">
+      <div class="wrap">
+        <div class="work-head">
+          <div>
+            <div class="eyebrow rv">Selected work</div>
+            <h2 class="rv">Shipped, <em>structured</em>, documented.</h2>
+            <p class="lead rv">Products I took from discovery and PRDs through engineering sprints, UAT, and live deployment.</p>
+          </div>
+          <div class="filters rv" role="tablist" aria-label="Filter projects by discipline">
+            <button class="on" type="button" data-filter="all">All work</button>
+            <button type="button" data-filter="pm">Product Management</button>
+            <button type="button" data-filter="eng">Engineering</button>
+          </div>
+        </div>
+
+        <div class="grid" id="work-grid">
+          <article class="card wide rv" data-cat="pm">
+            <div class="stage">
+              <img src="images/the-royals-logo.png" alt="The Royals logo">
+            </div>
+            <div class="bd">
+              <small>Product Management · MVP · Stanix Consulting</small>
+              <h3>The Royals: digital home for a social-impact organisation</h3>
+              <p>The Royals had no central platform to showcase community impact across Africa or convert visitor interest into donors, volunteers, and partners. I led the product from PRD to launch in a 4-week WAGILE cycle with weekly milestones.</p>
+              <ul>
+                <li>Defined site architecture, user flows, Definition of Ready, and Definition of Done</li>
+                <li>Decomposed requirements into Jira user stories with clear acceptance criteria</li>
+                <li>Coordinated design, engineering, and QA through UAT to production deployment</li>
+              </ul>
+              <div class="card-foot">
+                <a class="btn p sm" href="https://the-royals.vercel.app/" target="_blank" rel="noopener">Visit live site ↗</a>
+                <span class="pill">4-week PRD → Launch</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card rv" data-cat="pm eng">
+            <div class="stage">
+              <img src="images/trive-logo.png" alt="Trive — Wellbeing for workdays logo">
+            </div>
+            <div class="bd">
+              <small>Product + Engineering · Health-Tech · Product Dive</small>
+              <h3>Health Hub → Trive</h3>
+              <p>Workplace wellbeing platform for remote teams. Owned the PRD, feature scope, and user flows — and scaffolded the frontend, Python backend, Docker configuration, and PostgreSQL setup myself.</p>
+              <div class="card-foot">
+                <span class="pill g">PRD + User Flows</span>
+                <span class="pill">Python · Docker · Postgres</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card rv" data-cat="pm">
+            <div class="stage dark-stage">
+              <div style="display:flex;justify-content:space-between;align-items:center;font:11px var(--mono);color:var(--mu);margin-bottom:10px">
+                <span>PRODUCT ARTIFACTS</span>
+                <span style="color:var(--ac)">READY FOR DEV</span>
+              </div>
+              <div class="spec-preview">
+                <div class="spec-row"><span>01 · Problem &amp; PRD Scope</span><span class="status">Signed off</span></div>
+                <div class="spec-row"><span>02 · User Flows &amp; Wireframes</span><span class="status">Figma</span></div>
+                <div class="spec-row"><span>03 · Jira Backlog &amp; UAT Criteria</span><span class="status">Sprint Ready</span></div>
+              </div>
+            </div>
+            <div class="bd">
+              <small>Product craft &amp; writing</small>
+              <h3>PRDs, backlogs, roadmaps &amp; essays</h3>
+              <p>Structured discovery, journey mapping, sprint prioritisation, and public writing on bridging strategic marketing with consumer-first product thinking.</p>
+              <div class="card-foot">
+                <a class="btn sm" href="https://medium.com/@eworsjoshua/strategic-marketing-meets-product-thinking-rethinking-consumer-rewards-in-a-choice-driven-world-fbd3376c6bbe" target="_blank" rel="noopener">Read Medium essay ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="engineering">
+      <div class="wrap">
+        <div class="eyebrow rv">Full-stack engineering</div>
+        <h2 class="rv">I don’t just write specs. <em>I ship code.</em></h2>
+        <p class="lead rv">Full-stack software engineering training at Torillo Academy applied directly to live products — fluent enough to architect APIs, manage databases, and build functional MVPs.</p>
+
+        <div class="build">
+          <div class="term rv">
+            <div class="tb">
+              <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="term-tabs" role="tablist" aria-label="Funmade architecture views">
+                <button class="on" type="button" data-tab="overview">overview.sh</button>
+                <button type="button" data-tab="auth">auth_rbac.py</button>
+                <button type="button" data-tab="modules">endpoints.http</button>
+              </div>
+            </div>
+            <pre id="term"></pre>
+          </div>
+
+          <div class="stack rv">
+            <div>
+              <small>Featured Engineering Build</small>
+              <p><b>Funmade College School Management System.</b> Full-stack REST API and React portal supporting Admin, Teacher, and Student workflows across auth, people, classes, attendance, grades, and fees.</p>
+            </div>
+            <div>
+              <small>Backend &amp; Infrastructure</small>
+              <p>Python · Django · Django REST Framework · JWT Auth · PostgreSQL · Postman · Docker</p>
+            </div>
+            <div>
+              <small>Frontend &amp; Tooling</small>
+              <p>React · JavaScript · HTML5 · CSS3 · Bootstrap · Git &amp; GitHub · Render · Netlify</p>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <a class="btn p" href="https://github.com/eworsjoshua/Funmade-School" target="_blank" rel="noopener" data-mag>Code on GitHub ↗</a>
+              <a class="btn" href="https://funmadeblueberryschool.netlify.app" target="_blank" rel="noopener" data-mag>Live React portal ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="background">
+      <div class="wrap">
+        <div class="eyebrow rv">Career trajectory &amp; transferable edge</div>
+        <h2 class="rv">Eight years of <em>market truth</em> behind every build.</h2>
+        <p class="lead rv">
+          Before focusing on Product Management and Software Engineering, I spent 8+ years leading commercial strategy, brand activations, and operations. Those instincts directly sharpen how I frame problems, ship features, and drive adoption.
+        </p>
+
+        <div class="lens rv" role="tablist" aria-label="Experience perspective toggle">
+          <button class="on" type="button" data-l="p">How it powers my Product &amp; Engineering</button>
+          <button type="button" data-l="m">Commercial &amp; Marketing foundation</button>
+        </div>
+
+        <div class="map rv" id="map"></div>
+
+        <div class="tl rv">
+          <div class="now">
+            <small>2025 — PRESENT</small>
+            <b>Co-founder &amp; Head of Product · Verifakt</b>
+            <span>0→1 product leadership, v1 prototype engineering, roadmap, pricing, GTM, enterprise contracts, and live market pilots.</span>
+          </div>
+          <div>
+            <small>OCT 2025 — MAY 2026</small>
+            <b>Associate Product Manager · Product Dive (Trive) &amp; Stanix Consulting (The Royals)</b>
+            <span>PRDs, Jira backlogs, agile/WAGILE sprints, UAT, MVP launch, plus Python/Docker backend scaffolding.</span>
+          </div>
+          <div>
+            <small>2022 — 2026</small>
+            <b>Marketing Strategy Officer · OxfordBlue</b>
+            <span>GTM strategy and high-ROI activations across FMCG, finance, NGO, government, and sports (+25% revenue lift, 100%+ ROI on key projects).</span>
+          </div>
+          <div>
+            <small>2016 — 2022</small>
+            <b>Brand, Sports &amp; Supply Chain Roles · Adidi Solutions, City Sports Group, RNDC West Africa</b>
+            <span>SME market research, brand sponsorships &amp; partnerships, and logistics/supply chain operations for Samsung, Apple, HP, Dell, and Lenovo.</span>
+          </div>
+        </div>
+
+        <h3 class="subhead rv">Commercial &amp; Brand Highlights</h3>
+        <p class="sublead rv">Selected marketing and GTM initiatives that shaped my customer obsession and stakeholder execution.</p>
+
+        <div class="grid three">
+          <article class="card rv">
+            <div class="bd">
+              <small>Product-led marketing · Nestlé</small>
+              <h3>One Universal Card Voucher</h3>
+              <p>Led multi-team execution end to end for Nestlé Golden Morn, driving strong revenue growth and client adoption.</p>
+            </div>
+          </article>
+          <article class="card rv">
+            <div class="bd">
+              <small>Brand partnership · Bigi Drinks</small>
+              <h3>Bigi × Nigerian Idol</h3>
+              <p>Translated brand objectives into a disciplined execution plan across agencies, media, and internal stakeholders.</p>
+            </div>
+          </article>
+          <article class="card rv">
+            <div class="bd">
+              <small>National campaign · NFF</small>
+              <h3>AFCON 2023 “Let’s Do It Again”</h3>
+              <p>Nigerian Football Federation campaign spanning merchandise, influencers, governors, and traditional leaders.</p>
+            </div>
+          </article>
+          <article class="card rv">
+            <div class="bd">
+              <small>Enterprise &amp; FMCG roster</small>
+              <h3>Category execution at scale</h3>
+              <p>Delivered campaigns for Coca-Cola, Bigi, Sosa, Fearless, Schweppes, Waw, BAT, and an innovative reward deployment for Maltina.</p>
+            </div>
+          </article>
+          <article class="card rv">
+            <div class="bd">
+              <small>Founder venture</small>
+              <h3>Adidi Luxe Photobooth</h3>
+              <p>Built and marketed a mirror photobooth service for events and brand activations using paid-social funnels and referral loops.</p>
+            </div>
+          </article>
+          <article class="card rv">
+            <div class="bd">
+              <small>Full marketing archive</small>
+              <h3>Case studies on Notion</h3>
+              <p>Detailed campaign decks, GTM plans, and activation visuals from my marketing strategy work.</p>
+              <div class="card-foot">
+                <a class="btn sm" href="https://www.notion.so/Joshua-Eworitsemogha-Marketing-Strategy-Experience-Consultant-01dba9390fc9835abaec017e85b92b26?pvs=18" target="_blank" rel="noopener">Open Notion archive ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="toolkit">
+      <div class="wrap">
+        <div class="eyebrow rv">Toolkit &amp; Endorsements</div>
+        <h2 class="rv">The stack I <em>ship</em> with.</h2>
+
+        <div class="mq"><div id="mq"></div></div>
+
+        <div class="tg rv">
+          <div>
+            <b>Product Management</b>
+            <span>Jira</span><span>Confluence</span><span>Notion</span><span>Figma</span><span>Whimsical</span><span>Mixpanel</span><span>Slack</span>
+          </div>
+          <div>
+            <b>Delivery &amp; Strategy</b>
+            <span>PRDs</span><span>Agile / Scrum</span><span>WAGILE</span><span>Roadmapping</span><span>UAT</span><span>GTM Strategy</span><span>User Research</span>
+          </div>
+          <div>
+            <b>Software Engineering</b>
+            <span>Python</span><span>Django</span><span>DRF</span><span>React</span><span>JavaScript</span><span>PostgreSQL</span><span>Docker</span><span>Git / GitHub</span><span>Postman</span>
+          </div>
+          <div>
+            <b>Analytics &amp; AI</b>
+            <span>Google Analytics</span><span>Power BI</span><span>Excel</span><span>Claude</span><span>ChatGPT</span><span>Gemini</span><span>Lovable</span>
+          </div>
+        </div>
+
+        <div class="q">
+          <blockquote class="rv">
+            “He managed client relationships, resolved issues efficiently, and played a key role in positioning the product commercially.”
+            <cite>Abiola Adewole · MD, OxfordBlue Ltd</cite>
+          </blockquote>
+          <blockquote class="rv">
+            “He brought clarity, structure, and accountability to the process, ensuring all deliverables were met on time.”
+            <cite>Omokunmi Adeitan · Manager, Golden Morn, Nestlé</cite>
+          </blockquote>
+          <blockquote class="rv">
+            “A strong balance of strategic thinking and execution excellence. His calm leadership was key to delivery.”
+            <cite>Biola Aransiola · Brand Manager, Bigi Drinks</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact rv">
+          <div class="eyebrow">Open to Product Manager, Product Engineer &amp; Founding PM roles</div>
+          <h2>Let’s build something <em>people use</em>.</h2>
+          <p>Looking for someone who can own the product roadmap, speak fluently with engineers, write production code, and drive commercial adoption? Let’s talk.</p>
+          <div class="links">
+            <a class="btn p" href="mailto:eworsjoshua@gmail.com" data-mag>eworsjoshua@gmail.com</a>
+            <button class="btn" id="copy-email" type="button" data-mag>Copy email</button>
+            <a class="btn" href="tel:+2348063064786" data-mag>+234 806 306 4786</a>
+            <a class="btn" href="https://www.linkedin.com/in/eworsjoshua" target="_blank" rel="noopener" data-mag>LinkedIn ↗</a>
+            <a class="btn" href="https://github.com/eworsjoshua" target="_blank" rel="noopener" data-mag>GitHub ↗</a>
+            <a class="btn" href="https://www.instagram.com/eworsjoshua" target="_blank" rel="noopener" data-mag>Instagram ↗</a>
+            <a class="btn" href="https://docs.google.com/document/d/1PTm2-WDxG5BG47kMFw1wnhEwLemzUwUy66h-MCrvuq8/edit?usp=sharing" target="_blank" rel="noopener" data-mag>Résumé ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="y"></span> Joshua Eworitsemogha · Product Manager &amp; Full-Stack Engineer · Lagos, Nigeria</div>
+  </footer>
+
+  <script>
+    const $ = (s, c = document) => c.querySelector(s);
+    const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+
+    $('#y').textContent = new Date().getFullYear();
+
+    // Mobile drawer toggle
+    const menuBtn = $('#menu-btn');
+    const drawer = $('#mobile-drawer');
+    function closeDrawer() {
+      drawer.classList.remove('open');
+      drawer.setAttribute('aria-hidden', 'true');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }
+    menuBtn.addEventListener('click', () => {
+      const open = drawer.classList.toggle('open');
+      drawer.setAttribute('aria-hidden', String(!open));
+      menuBtn.setAttribute('aria-expanded', String(open));
+    });
+    $$('#mobile-drawer a').forEach(a => a.addEventListener('click', closeDrawer));
+
+    // Reveal animations & stat counters
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('on');
+        $$('[data-n]', entry.target).forEach(counter => {
+          const target = +counter.dataset.n;
+          const suffix = counter.dataset.s || '';
+          const t0 = performance.now();
+          (function step(now) {
+            const k = Math.min(1, (now - t0) / 1100);
+            counter.textContent = Math.round(target * (1 - Math.pow(1 - k, 3))) + suffix;
+            if (k < 1) requestAnimationFrame(step);
+          })(t0);
+        });
+        io.unobserve(entry.target);
+      });
+    }, { threshold: 0.12 });
+    $$('.rv').forEach(el => io.observe(el));
+
+    // Scroll progress bar & active nav link tracking
+    const navLinks = $$('#nav-links a');
+    const trackedSections = navLinks.map(a => $(a.getAttribute('href'))).filter(Boolean);
+
+    function updateScrollUI() {
+      const maxScroll = document.body.scrollHeight - innerHeight;
+      if (maxScroll > 0) {
+        $('#bar').style.width = (scrollY / maxScroll) * 100 + '%';
+      }
+      let currentId = '';
+      for (const sec of trackedSections) {
+        if (scrollY + 140 >= sec.offsetTop) currentId = sec.id;
+      }
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + currentId));
+    }
+    addEventListener('scroll', updateScrollUI, { passive: true });
+    updateScrollUI();
+
+    // Subtle pointer glow (desktop only)
+    if (matchMedia('(pointer:fine)').matches) {
+      addEventListener('pointermove', e => {
+        const g = $('#glow');
+        g.style.left = e.clientX + 'px';
+        g.style.top = e.clientY + 'px';
+      });
+
+      $$('[data-mag]').forEach(btn => {
+        btn.addEventListener('pointermove', e => {
+          const r = btn.getBoundingClientRect();
+          btn.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * 0.14}px, ${(e.clientY - r.top - r.height / 2) * 0.22}px)`;
+        });
+        btn.addEventListener('pointerleave', () => {
+          btn.style.transform = '';
+        });
+      });
+    }
+
+    // Selected Work filter tabs
+    const filterButtons = $$('.filters button');
+    const workCards = $$('#work-grid article');
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        filterButtons.forEach(b => b.classList.toggle('on', b === btn));
+        workCards.forEach(card => {
+          const cats = (card.dataset.cat || '').split(' ');
+          card.classList.toggle('hidden', filter !== 'all' && !cats.includes(filter));
+        });
+      });
+    });
+
+    // Verifakt interactive stepper + simulated live feed
+    const st = $$('.st');
+    const bars = $('#bars');
+    const feed = $('#feed');
+    bars.innerHTML = '<i></i>'.repeat(9);
+    const events = [
+      ['Promoter checked in · geofence verified', 'ok'],
+      ['Customer engagement captured', 'ok'],
+      ['Duplicate phone entry flagged', 'bad'],
+      ['Reward issued & reconciled', 'ok'],
+      ['Daily closeout stock synced', 'ok']
+    ];
+    let si = 0;
+    function step(i) {
+      si = i;
+      st.forEach((s, j) => s.classList.toggle('on', j === i));
+      $$('i', bars).forEach(b => {
+        b.style.height = (22 + Math.random() * 72) + '%';
+      });
+      const [text, cls] = events[(i + Math.floor(Math.random() * 2)) % events.length];
+      feed.insertAdjacentHTML('afterbegin', `<div><span>${text}</span><span class="${cls}">${cls === 'ok' ? '✓' : '⚑'}</span></div>`);
+      while (feed.children.length > 3) feed.lastChild.remove();
+    }
+    st.forEach((s, i) => s.addEventListener('click', () => step(i)));
+    step(0);
+    setInterval(() => step((si + 1) % 4), 2800);
+
+    // Interactive Engineering Terminal Tabs
+    const termViews = {
+      overview: [
+        '<span class="c">$</span> python manage.py runserver',
+        '<span class="c">#</span> Funmade College · School Management System',
+        '',
+        'modules   auth · people · classes',
+        '          attendance · grades · fees',
+        'roles     admin | teacher | student',
+        'auth      JWT + role-based access control',
+        'database  PostgreSQL (Dockerized local dev)',
+        'deploy    Render (Django API) · Netlify (React portal)',
+        '',
+        '<span class="c">✓</span> 6 core modules shipped phase-by-phase on GitHub'
+      ],
+      auth: [
+        '<span class="c">#</span> Role-based permissions &amp; JWT flow',
+        'POST /api/auth/token/        <span class="m">-> issue access &amp; refresh JWT</span>',
+        'POST /api/auth/token/refresh <span class="m">-> rotate session token</span>',
+        '',
+        'class RolePermission(BasePermission):',
+        '    allowed_roles = ["ADMIN", "TEACHER"]',
+        '    <span class="m"># Enforces strict separation across student,</span>',
+        '    <span class="m"># teacher, and administrator endpoints</span>',
+        '',
+        '<span class="c">✓</span> Verified via Postman collection &amp; integration tests'
+      ],
+      modules: [
+        '<span class="c">#</span> Core REST API resources (DRF)',
+        'GET/POST   /api/people/students/    <span class="m">-> enrolment &amp; profiles</span>',
+        'GET/POST   /api/classes/            <span class="m">-> cohorts &amp; assignments</span>',
+        'POST       /api/attendance/mark/    <span class="m">-> daily class roll-call</span>',
+        'GET/PATCH  /api/grades/             <span class="m">-> term assessments</span>',
+        'GET/POST   /api/fees/invoices/      <span class="m">-> tuition billing &amp; status</span>',
+        '',
+        '<span class="c">✓</span> Consumed by React frontend via Netlify'
+      ]
+    };
+
+    const termEl = $('#term');
+    let termStarted = false;
+    function renderTermStatic(key) {
+      termEl.innerHTML = termViews[key].join('\n');
+    }
+
+    $$('.term-tabs button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        $$('.term-tabs button').forEach(b => b.classList.toggle('on', b === btn));
+        termStarted = true;
+        renderTermStatic(btn.dataset.tab);
+      });
+    });
+
+    new IntersectionObserver((entries, obs) => {
+      if (!entries[0].isIntersecting || termStarted) return;
+      termStarted = true;
+      obs.disconnect();
+      const lines = termViews.overview;
+      let idx = 0;
+      (function typeNext() {
+        if (idx >= lines.length) return;
+        termEl.innerHTML += lines[idx++] + '\n';
+        setTimeout(typeNext, idx === 1 ? 350 : 220);
+      })();
+    }, { threshold: 0.25 }).observe($('.term'));
+
+    // Transferable lens toggle
+    const lensData = {
+      p: [
+        ['01 · PROBLEM FRAMING', 'Client briefs → PRDs & scope', 'Years of dissecting ambiguous client requests directly inform crisp product specs and user stories.'],
+        ['02 · USER DISCOVERY', 'Market insight → Journey maps', 'Field interviews and consumer behaviour research translate into flows grounded in reality.'],
+        ['03 · EXECUTION', 'Multi-team rollouts → Agile sprints', 'Coordinating agencies and ops teams prepared me to lead designers, QA, and engineers to ship.'],
+        ['04 · OUTCOMES', 'Campaign ROI → Product metrics', 'Measuring conversion and revenue ensures every feature ties back to measurable value.']
+      ],
+      m: [
+        ['BRIEF', 'Client discovery sessions', 'Uncovering commercial bottlenecks across FMCG, finance, NGO, government, and sports.'],
+        ['INSIGHT', 'Consumer & SME research', 'Field testing messaging, reward mechanics, and buyer psychology in live markets.'],
+        ['ACTIVATION', 'Multi-team campaign rollouts', 'Executing national programs like Nestlé Golden Morn, Bigi × Nigerian Idol, and AFCON 2023.'],
+        ['ROI', 'Campaign performance & growth', 'Delivered +25% revenue growth and 100%+ ROI on flagship brand projects.']
+      ]
+    };
+
+    function renderLens(key) {
+      $('#map').innerHTML = lensData[key].map(item =>
+        `<div><small>${item[0]}</small><b>${item[1]}</b><span>${item[2]}</span></div>`
+      ).join('');
+      $$('.lens button').forEach(b => b.classList.toggle('on', b.dataset.l === key));
+    }
+    $$('.lens button').forEach(b => b.addEventListener('click', () => renderLens(b.dataset.l)));
+    renderLens('p');
+
+    // Marquee
+    const tools = ['Jira', 'Figma', 'Notion', 'Python', 'Django', 'React', 'PostgreSQL', 'Docker', 'Confluence', 'Mixpanel', 'Postman', 'GitHub', 'Power BI', 'Whimsical', 'Claude'];
+    $('#mq').innerHTML = [...tools, ...tools].map(t => `<span>${t}</span>`).join('');
+
+    // Copy email button
+    const copyBtn = $('#copy-email');
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText('eworsjoshua@gmail.com');
+        copyBtn.textContent = 'Copied ✓';
+        setTimeout(() => { copyBtn.textContent = 'Copy email'; }, 2000);
+      } catch {
+        copyBtn.textContent = 'eworsjoshua@gmail.com';
+      }
+    });
+  </script>
+</body>
+</html>
